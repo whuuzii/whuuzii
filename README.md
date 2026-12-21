@@ -2,7 +2,7 @@
 ![](link)
 
 <img src="https://64.media.tumblr.com/7158df323ed694eb95bbc52032dcac46/62c85e8448eea3ab-cb/s1280x1920/ae0810e5e290e64017fb6da97d794aa61b3e0822.pnj">
-<h1 class="color-bg-subtle" align="center"> 🐭 zeren </h1> 
+<h1 class="color-bg-subtle" align="center"> 🐭 zeren (or amy)</h1> 
 <p align="center"> 18y/o, he/love, yumeshipper
 <p align="center"> amy rose irl 💪
 <p align="center"> HUUUGGEEE nerd
