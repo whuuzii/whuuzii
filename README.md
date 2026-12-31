@@ -24,6 +24,7 @@
   <b>FANDOMS:</b> mouse p.i. for hire, splatoon, pokemon, pizza tower, look outside, <br>
   cuphead, bendy and the ink machine, dandy's world, <br>
   myth of the machine, ratchet and clank, jak and daxter, sonic the hedgehog, etc.
+<p align="left"> i really like to roleplay! i'm not always IC but i'm willing to be. i only rp as OCs and never CCs.
 <p align="left"> i'm socially anxious and shy so i sometimes won't talk. i can also come off as dry but it's unintentional and doesn't mean i'm uninterested
 <p align="left"> 
   <img src="https://64.media.tumblr.com/70de6f0b5da4a403d6ab6eb03b375cd9/71035c9d1c4846b5-c7/s100x200/f28273f63d71af23134d15933b25ea49df808c7d.gifv" width="20px"> 
